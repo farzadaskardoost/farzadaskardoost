@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Farzad 👋
 
-<!--
-**farzadaskardoost/farzadaskardoost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Network and Software Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+I'm a student interested in programming, web development, and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **HTML, CSS, and JavaScript**
+- 🐍 Familiar with **Python fundamentals**
+- 🛠️ Basic experience with **Git and GitHub**
+- 💻 Building practical projects to improve my development skills
+- 🎯 Focused on learning, problem-solving, and building a professional portfolio
+
+### Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+### Projects
+
+- **Personal Portfolio:** [View Website](https://farzadaskardoost.github.io/farzad-portfolio/)
+
+### Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/farzad-askardoost-a89677445)
+- [Personal Website](https://farzadaskardoost.github.io/farzad-portfolio/)
+
+---
+
+*Always learning, building, and improving.*
